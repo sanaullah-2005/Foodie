@@ -23,7 +23,7 @@ const Navbar = ({ cartCount, onCartOpen, onReelsOpen }) => {
             <nav className={`navbar ${scrolled ? 'navbar-scrolled' : ''}`}>
                 <div className="nav-container container">
                     {/* Logo */}
-                    <a href="#home" className="nav-logo"> <h2 className='nav-logo nav-logo-text'>🍽️Foodie</h2>
+                    <a href="#home" className="nav-logo"> <h2 className='nav-logo nav-logo-text'>Foodie</h2>
                         {/* <img src="/logo.png" alt="Logo" className="nav-logo-img" /> */}
                     </a>
 
